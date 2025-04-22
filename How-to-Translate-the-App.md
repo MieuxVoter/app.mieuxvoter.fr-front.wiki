@@ -7,5 +7,7 @@
 
 ## For developers
 
-If a new language was added, update [l10n.toml](https://github.com/MieuxVoter/majority-judgment-web-app/blob/master/l10n.toml).
+> Ideally developers should have nothing to do but merge ; fix this if you can… :smile_cat: 
 
+If a new language was added, update [l10n.toml](https://github.com/MieuxVoter/majority-judgment-web-app/blob/master/l10n.toml).
+You might need to update [i18n.config.js](https://github.com/MieuxVoter/majority-judgment-web-app/blob/master/i18n.config.js) as well.
